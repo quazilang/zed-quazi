@@ -2,7 +2,7 @@
 set -euo pipefail
 
 repository_dir=$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
-grammar_dir=${QUAZI_TREE_SITTER_DIR:-"$repository_dir/../tree-sitter"}
+grammar_dir=${QZ_TREE_SITTER_DIR:-"$repository_dir/../tree-sitter"}
 
 if [[ ! -d $grammar_dir/.git ]]; then
   printf 'canonical tree-sitter checkout is unavailable: %s\n' "$grammar_dir" >&2

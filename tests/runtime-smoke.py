@@ -156,7 +156,7 @@ def main():
         }))
 
         env = {key: value for key, value in os.environ.items()
-               if key not in ("WAYLAND_DISPLAY", "QUAZI_LSP_COMMAND")}
+               if key not in ("WAYLAND_DISPLAY", "QZ_LSP_COMMAND")}
         # Zed compiles the extension with the user's Rust toolchain (it needs
         # the wasm32-wasip2 target); keep rustup's homes outside the isolated one.
         real_home = Path.home()
